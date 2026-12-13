@@ -1,3 +1,4 @@
+/* Project list and interactive card layout. */
 .projects-section {
   width: 100%;
   padding: 2.5rem 0;
@@ -34,8 +35,14 @@
   max-width: 860px;
 }
 
-.project-card:hover {
+.project-card:hover,
+.project-card:focus-visible {
   transform: translateY(-2px);
+}
+
+.project-card:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 4px;
 }
 
 .project-card .themed-box {
@@ -71,6 +78,7 @@ body.dark .project-details {
   background: rgba(15, 23, 42, 0.55);
 }
 
+/* Collapsible project descriptions. */
 .project-details {
   max-height: 0;
   opacity: 0;
@@ -100,6 +108,7 @@ body.dark .project-details {
   color: var(--primary);
   font-weight: 700;
   text-decoration: none;
+  transition: color 0.2s ease;
 }
 
 .project-link:hover {

@@ -1,3 +1,4 @@
+/* Sticky glass-style navigation and brand. */
 .navbar {
   position: sticky;
   top: 1rem;
@@ -17,8 +18,21 @@
   transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
+/* Keep navbar labels legible against the dark background. */
 body.dark .navbar {
   background: rgba(3, 8, 20, 0.75);
+}
+
+body.dark .navbar .brand,
+body.dark .navbar .brand-text strong,
+body.dark .navbar .nav_links a,
+body.dark .navbar #mobile {
+  color: #fde68a;
+}
+
+body.dark .navbar .nav_links {
+  background: #0f172a;
+  border-color: rgba(253, 230, 138, 0.2);
 }
 
 .navbar:hover {
@@ -54,6 +68,7 @@ body.dark .navbar {
   align-items: center;
 }
 
+/* Navigation links and their hover/focus feedback. */
 .nav_links {
   display: flex;
   gap: 0.75rem;
@@ -79,10 +94,17 @@ body.dark .navbar {
 }
 
 .nav_links a:hover,
+.nav_links a:focus-visible,
 .nav_links a.active {
   color: var(--primary);
   background: rgba(37, 99, 235, 0.16);
   transform: translateY(-1px);
+}
+
+.nav_links a:focus-visible,
+#mobile:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
 }
 
 .nav_links a::after {
@@ -100,6 +122,17 @@ body.dark .navbar {
   opacity: 1;
 }
 
+body.dark .nav_links a:hover,
+body.dark .nav_links a:focus-visible,
+body.dark .nav_links a.active {
+  background: rgba(253, 230, 138, 0.12);
+}
+
+body.dark .nav_links a:focus-visible,
+body.dark #mobile:focus-visible {
+  outline-color: #fde68a;
+}
+
 #mobile {
   display: none;
   font-size: 1.25rem;
@@ -109,6 +142,7 @@ body.dark .navbar {
   background: transparent;
 }
 
+/* Compact menu layout for small screens. */
 @media screen and (max-width: 800px) {
   .navbar {
     border-radius: 24px;
@@ -146,5 +180,10 @@ body.dark .navbar {
     border-radius: 50%;
     background: var(--surface-strong);
     border: 1px solid var(--border);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+  }
+
+  #mobile:hover {
+    transform: translateY(-1px);
   }
 }

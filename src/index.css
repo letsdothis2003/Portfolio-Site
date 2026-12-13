@@ -1,3 +1,4 @@
+/* Establish consistent typography and page-level defaults. */
 body {
   margin: 0;
   font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
@@ -10,6 +11,7 @@ body {
   overflow-x: hidden;
 }
 
+/* Normalize sizing and shared HTML element behavior. */
 * {
   box-sizing: border-box;
 }
@@ -28,4 +30,16 @@ textarea {
 img {
   max-width: 100%;
   display: block;
+}
+
+/* Keep the footer visually distinct and centered. */
+.site-footer {
+  padding: 2rem;
+  text-align: center;
+  margin-top: auto;
+  border-top: 1px solid #ccc;
+}
+
+.site-footer p {
+  margin: 0;
 }

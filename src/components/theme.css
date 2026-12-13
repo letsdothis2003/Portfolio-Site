@@ -1,3 +1,4 @@
+/* Shared color tokens for light mode. */
 :root {
   --bg: #f3f6fb;
   --surface: #ffffff;
@@ -21,6 +22,7 @@ body {
   line-height: 1.6;
 }
 
+/* Dark theme overrides for the page and About content. */
 body.dark {
   background-color: #020617;
   color: #f8fafc;
@@ -72,6 +74,54 @@ body.dark .detail-list--description li {
   background: rgba(15, 23, 42, 0.45);
 }
 
+/* Subtle entrance motion shared across all portfolio pages. */
+@keyframes enter-from-top {
+  from {
+    opacity: 0;
+    translate: 0 -0.5rem;
+  }
+
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@keyframes enter-from-bottom {
+  from {
+    opacity: 0;
+    translate: 0 0.75rem;
+  }
+
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.app-layout > .navbar {
+  animation: enter-from-top 450ms ease-out both;
+}
+
+.app-layout > .main-content {
+  animation: enter-from-bottom 550ms 80ms ease-out both;
+}
+
+.app-layout > .site-footer {
+  animation: fade-in 500ms 180ms ease-out both;
+}
+
+/* Shared element sizing, reusable containers, and buttons. */
 * {
   box-sizing: border-box;
 }
@@ -160,4 +210,16 @@ button.primary-btn:focus {
 
 .theme-toggle-container .switchmode-button {
   box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+}
+
+/* Respect visitors who ask the browser to minimize motion. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
 }

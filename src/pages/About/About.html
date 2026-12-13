@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex, nofollow, noimageindex" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=yes"
+    />
+    <meta http-equiv="x-ua-compatible" content="IE=edge" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>Fahim Tanvir's Site</title>
+    <link rel="icon" href="../../../vite.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../../index.css" />
+    <link rel="stylesheet" href="../../components/theme.css" />
+    <link rel="stylesheet" href="../../components/Navbar/Navbar.css" />
+    <link rel="stylesheet" href="../../components/SwitchMode/SwitchMode.css" />
+    <link rel="stylesheet" href="./About.css" />
+    <script type="module" src="./About.js"></script>
+  </head>
+  <body>
+    <div class="app-layout">
+      <!-- Primary site navigation. -->
+      <nav class="navbar">
+        <div class="brand">
+          <div class="brand-text"><strong>Fahim Tanvir</strong></div>
+        </div>
+        <div class="nav-controls">
+          <ul class="nav_links">
+            <li>
+              <a class="active" href="./About.html" aria-current="page"
+                >About Me</a
+              >
+            </li>
+            <li>
+              <a href="../Projects/Projects.html">Portfolio/My Projects</a>
+            </li>
+            <li><a href="../Contact/Contact.html">Contact Me</a></li>
+          </ul>
+          <div class="nav-switch">
+            <button
+              type="button"
+              class="switchmode-button"
+              aria-label="Toggle color theme"
+              aria-pressed="false"
+            >
+              <span class="switchmode-track"></span>
+              <span class="switchmode-knob"></span>
+              <span class="switchmode-icon switchmode-sun">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="4" fill="currentColor" />
+                  <path
+                    d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-width="2"
+                  />
+                </svg>
+              </span>
+              <span class="switchmode-icon switchmode-moon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M20.2 15.3A8.5 8.5 0 0 1 8.7 3.8 8.5 8.5 0 1 0 20.2 15.3Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </span>
+            </button>
+          </div>
+        </div>
+        <button
+          id="mobile"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </nav>
+
+      <main class="main-content">
+        <!-- About page introduction and career summary. -->
+        <section id="about" class="about-section">
+          <div class="themed-box about-content">
+            <img
+              id="Self-Portrait"
+              class="about-portrait"
+              src="./About.jpg"
+              alt="Self portrait of Fahim Tanvir"
+            />
+
+            <div class="about-text">
+              <h2>About Me</h2>
+              <p>
+                Hello, I'm <strong>Fahim Tanvir</strong> (Pronounced FAH-HEEM
+                TAN-VEER), a passionate developer focused on creating meaningful
+                solutions.
+              </p>
+              <p>
+                My technical interests span database systems, web development,
+                UI/UX design, and machine learning. I love exploring how
+                technology works behind the scenes and researching ethical
+                usage, safeguards, and regulations.
+              </p>
+              <p>
+                I've gained hands-on experience in education, mentoring, and AI
+                integration. I enjoy stepping outside my comfort zone and
+                learning new skills. One of my greatest strengths is translating
+                complex technical concepts into clear, understandable
+                explanations for casual audiences.
+              </p>
+
+              <div class="about-details-grid">
+                <!-- Skills and technologies grouped by category. -->
+                <div class="about-detail-card">
+                  <h3>Skills and technologies</h3>
+                  <div class="detail-table">
+                    <div class="detail-column">
+                      <strong>Programming Languages</strong>
+                      <ul class="detail-list detail-list--inline">
+                        <li>JavaScript</li>
+                        <li>Python</li>
+                        <li>Java</li>
+                        <li>C++</li>
+                        <li>SQL</li>
+                        <li>PHP</li>
+                        <li>R</li>
+                      </ul>
+                    </div>
+                    <div class="detail-column">
+                      <strong>Markup, Styling &amp; Design</strong>
+                      <ul class="detail-list detail-list--inline">
+                        <li>HTML &amp; CSS</li>
+                        <li>React</li>
+                        <li>Bootstrap</li>
+                        <li>Streamlit</li>
+                        <li>Figma</li>
+                        <li>Canva</li>
+                      </ul>
+                    </div>
+                    <div class="detail-column">
+                      <strong>AI / ML &amp; Data Science</strong>
+                      <ul class="detail-list detail-list--inline">
+                        <li>NLP</li>
+                        <li>Scikit-learn</li>
+                        <li>Google Colab</li>
+                        <li>Jupyter Notebook</li>
+                      </ul>
+                    </div>
+                    <div class="detail-column">
+                      <strong>Databases &amp; Data Platforms</strong>
+                      <ul class="detail-list detail-list--inline">
+                        <li>Microsoft SQL Server</li>
+                        <li>Slate CRM</li>
+                        <li>Firebase</li>
+                        <li>Supabase</li>
+                        <li>PocketBase</li>
+                      </ul>
+                    </div>
+                    <div class="detail-column">
+                      <strong>Developer Tools &amp; Platforms</strong>
+                      <ul class="detail-list detail-list--inline">
+                        <li>Git &amp; GitHub</li>
+                        <li>Docker</li>
+                        <li>Cursor</li>
+                        <li>Render</li>
+                        <li>Vercel</li>
+                        <li>Netlify</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Professional and academic experience history. -->
+                <div class="about-detail-card">
+                  <h3>Places I&rsquo;ve worked at</h3>
+                  <ul
+                    class="detail-list detail-list--solid detail-list--inline"
+                  >
+                    <li>CUNY</li>
+                    <li>CodePath</li>
+                    <li>Thrive Collective</li>
+                    <li>
+                      Selective Corporate Summer Internship Program (SCIP)
+                    </li>
+                    <li>Vanguarde Digital</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Portfolio resume call to action. -->
+            <div class="about-footer">
+              <p class="cta-label">Ready to work together?</p>
+              <button class="resume-link-btn" type="button">
+                View My Resume
+              </button>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>
+          &copy; 2024-<span data-current-year></span> F. Tanvir. Site made with
+          HTML, CSS, JavaScript and GitHub Pages.
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>

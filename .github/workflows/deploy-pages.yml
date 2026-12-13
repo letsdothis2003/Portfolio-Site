@@ -21,17 +21,38 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Setup Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
-          cache: npm
+      - name: Assemble static site
+        env:
+          CONTACT_API: ${{ secrets.CONTACT_API }}
+        run: |
+          if [ -z "$CONTACT_API" ]; then
+            echo "::error::Configure the CONTACT_API Actions secret with the Web3Forms access key."
+            exit 1
+          fi
 
-      - name: Install dependencies
-        run: npm install
+          mkdir -p site
+          cp index.html site/
+          cp -R src site/src
+          cp -R public/. site/
 
-      - name: Build
-        run: npm run build
+          python3 - <<'PY'
+          import os
+          import re
+          from html import escape
+          from pathlib import Path
+
+          access_key = os.environ["CONTACT_API"]
+          if not re.fullmatch(r"[0-9a-fA-F]{8}-(?:[0-9a-fA-F]{4}-){3}[0-9a-fA-F]{12}", access_key):
+              raise SystemExit("CONTACT_API must be the UUID access key from Web3Forms.")
+
+          contact_page = Path("site/src/pages/Contact/Contact.html")
+          html = contact_page.read_text()
+          if html.count("CONTACT_API") != 1:
+              raise SystemExit("Expected one CONTACT_API placeholder in Contact.html")
+
+          access_key = escape(access_key, quote=True)
+          contact_page.write_text(html.replace("CONTACT_API", access_key, 1))
+          PY
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
@@ -39,7 +60,7 @@ jobs:
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: site
 
   deploy:
     needs: build

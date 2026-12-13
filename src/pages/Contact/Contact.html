@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex, nofollow, noimageindex" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=yes"
+    />
+    <meta http-equiv="x-ua-compatible" content="IE=edge" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>Fahim Tanvir's Contact</title>
+    <link rel="icon" href="../../../vite.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../../index.css" />
+    <link rel="stylesheet" href="../../components/theme.css" />
+    <link rel="stylesheet" href="../../components/Navbar/Navbar.css" />
+    <link rel="stylesheet" href="../../components/SwitchMode/SwitchMode.css" />
+    <link rel="stylesheet" href="./Contact.css" />
+    <script type="module" src="./Contact.js"></script>
+  </head>
+  <body>
+    <div class="app-layout">
+      <!-- Primary site navigation. -->
+      <nav class="navbar">
+        <div class="brand">
+          <div class="brand-text"><strong>Fahim Tanvir</strong></div>
+        </div>
+        <div class="nav-controls">
+          <ul class="nav_links">
+            <li><a href="../About/About.html">About Me</a></li>
+            <li>
+              <a href="../Projects/Projects.html">Portfolio/My Projects</a>
+            </li>
+            <li>
+              <a class="active" href="./Contact.html" aria-current="page"
+                >Contact Me</a
+              >
+            </li>
+          </ul>
+          <div class="nav-switch">
+            <button
+              type="button"
+              class="switchmode-button"
+              aria-label="Toggle color theme"
+              aria-pressed="false"
+            >
+              <span class="switchmode-track"></span>
+              <span class="switchmode-knob"></span>
+              <span class="switchmode-icon switchmode-sun">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="4" fill="currentColor" />
+                  <path
+                    d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-width="2"
+                  />
+                </svg>
+              </span>
+              <span class="switchmode-icon switchmode-moon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M20.2 15.3A8.5 8.5 0 0 1 8.7 3.8 8.5 8.5 0 1 0 20.2 15.3Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </span>
+            </button>
+          </div>
+        </div>
+        <button
+          id="mobile"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </nav>
+
+      <main class="main-content">
+        <!-- Web3Forms delivers contact submissions to the configured inbox. -->
+        <section id="contact" class="contact-section">
+          <div class="form-container">
+            <h2>Contact Me</h2>
+            <form
+              id="contact-form"
+              action="https://api.web3forms.com/submit"
+              method="POST"
+            >
+              <input type="hidden" name="access_key" value="CONTACT_API" />
+              <input
+                type="text"
+                name="name"
+                placeholder="Your Name"
+                autocomplete="name"
+                required
+              />
+              <input
+                type="email"
+                name="email"
+                placeholder="Your Email"
+                autocomplete="email"
+                required
+              />
+              <textarea
+                name="message"
+                placeholder="Your Message"
+                required
+              ></textarea>
+              <div class="button-box">
+                <button type="submit" class="submit-btn">Submit</button>
+              </div>
+            </form>
+
+            <!-- Direct professional profile links. -->
+            <div class="contact-links">
+              <p>You can also find me here:</p>
+              <ul>
+                <li>
+                  <a
+                    href="https://github.com/letsdothis2003"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-link"
+                  >
+                    <svg
+                      class="social-icon"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.75 2.67 3.47 2.02.1-.72.39-1.22.7-1.5-2.47-.28-5.06-1.23-5.06-5.49 0-1.21.43-2.2 1.15-2.98-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.98 0 4.27-2.6 5.2-5.08 5.48.4.35.75 1.02.75 2.07v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"
+                      />
+                    </svg>
+                    <span>GitHub</span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.linkedin.com/in/fahim-t-30991b27a/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-link"
+                  >
+                    <svg
+                      class="social-icon"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.9H4.98V9.4h2.95v9.5ZM6.45 8.1a1.71 1.71 0 1 1 0-3.42 1.71 1.71 0 0 1 0 3.42Zm12.45 10.8h-2.94v-4.62c0-1.1-.02-2.51-1.53-2.51-1.53 0-1.77 1.19-1.77 2.43v4.7H9.72V9.4h2.82v1.3h.04c.39-.74 1.35-1.53 2.78-1.53 2.98 0 3.54 1.96 3.54 4.51v5.22Z"
+                      />
+                    </svg>
+                    <span>LinkedIn</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>
+          &copy; 2024-<span data-current-year></span> F. Tanvir. Site made with
+          HTML, CSS, JavaScript and Github Pages.
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>

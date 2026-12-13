@@ -1,3 +1,4 @@
+/* Contact form layout and input feedback. */
 .contact-section {
   width: 100%;
   padding: 2.5rem 0;
@@ -35,6 +36,14 @@ textarea {
   background: var(--surface-strong);
   color: inherit;
   box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus-visible,
+textarea:focus-visible {
+  border-color: var(--primary);
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.14);
 }
 
 textarea {
@@ -42,6 +51,7 @@ textarea {
   resize: vertical;
 }
 
+/* Submit action and external profile links. */
 .button-box {
   padding-top: 0.25rem;
 }
@@ -58,12 +68,20 @@ textarea {
   font-size: 1rem;
   font-weight: 700;
   cursor: pointer;
-  transition: transform 0.2s ease, opacity 0.2s ease;
+  transition: transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
 }
 
-.submit-btn:hover {
+.submit-btn:hover,
+.submit-btn:focus-visible {
   transform: translateY(-1px);
   opacity: 0.96;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.22);
+}
+
+.submit-btn:focus-visible,
+.social-link:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
 }
 
 .contact-links {
@@ -104,4 +122,7 @@ textarea {
 
 .social-icon {
   color: var(--primary);
+  width: 1em;
+  height: 1em;
+  flex: none;
 }

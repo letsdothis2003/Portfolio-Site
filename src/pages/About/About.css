@@ -1,3 +1,4 @@
+/* Responsive portrait, introduction, and resume layout. */
 .about-section {
   width: 100%;
   padding: 2.5rem 0;
@@ -21,7 +22,7 @@
 
 @media (min-width: 880px) {
   .about-section .themed-box {
-    grid-template-columns: 320px minmax(420px, 1fr);
+    grid-template-columns: minmax(320px, 40%) minmax(420px, 1fr);
     grid-template-areas:
       "image text"
       "footer footer";
@@ -30,12 +31,18 @@
 
 .about-portrait {
   grid-area: image;
+  align-self: start;
   width: 100%;
   height: auto;
-  max-height: 560px;
+  max-height: none;
   border-radius: 24px;
-  object-fit: cover;
   box-shadow: 0 24px 60px rgba(15, 23, 42, 0.12);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.about-portrait:hover {
+  transform: scale(1.01);
+  box-shadow: 0 28px 68px rgba(15, 23, 42, 0.16);
 }
 
 .about-text {
@@ -79,6 +86,7 @@
   line-height: 1.8;
 }
 
+/* Skill and experience cards. */
 .about-details-grid {
   display: grid;
   gap: 1.5rem;
@@ -90,6 +98,12 @@
   border-radius: 20px;
   background: rgba(59, 130, 246, 0.08);
   border: 1px solid rgba(59, 130, 246, 0.14);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.about-detail-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
 }
 
 .about-detail-card h3 {
@@ -130,6 +144,12 @@
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.85);
   border: 1px solid rgba(148, 163, 184, 0.16);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.detail-list li:hover {
+  transform: translateY(-2px);
+  border-color: rgba(37, 99, 235, 0.35);
 }
 
 .detail-list--description {
